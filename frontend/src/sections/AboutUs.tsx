@@ -40,7 +40,7 @@ function AboutUs() {
             <div className="relative rounded-2xl overflow-hidden shadow-lg border border-stone-200/80 bg-emerald-950 group">
               <img
                 src="/profile.png"
-                alt="Bobbi Tea Milk Tea House"
+                alt="Bobbitea Milk Tea House"
                 className="w-full h-[360px] sm:h-[440px] object-cover transition-transform duration-500 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-emerald-950/85 via-transparent to-transparent" />
@@ -63,13 +63,13 @@ function AboutUs() {
             </span>
 
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-stone-900 tracking-tight leading-tight">
-              Welcome to Bobbi Tea Milk Tea House
+              Welcome to Bobbitea Milk Tea House
             </h2>
 
             <div className="mt-6 space-y-4 text-stone-600 text-base sm:text-lg leading-relaxed">
               <p>
                 <strong className="font-semibold text-stone-900">
-                  Bobbi Tea Milk Tea House
+                  Bobbitea Milk Tea House
                 </strong>{' '}
                 is your neighborhood destination for refreshing milk teas,
                 flavorful coffees, crispy snacks, stone-baked pizzas, and

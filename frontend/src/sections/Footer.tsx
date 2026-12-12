@@ -20,7 +20,7 @@ function Footer() {
                 🍃
               </span>
               <h2 className="text-2xl font-extrabold text-white tracking-tight">
-                Bobbi Tea Milk Tea House
+                Bobbitea Milk Tea House
               </h2>
             </div>
 
@@ -90,7 +90,7 @@ function Footer() {
                   <div>
                     <p className="text-xs text-stone-400">Follow us on Facebook</p>
                     <p className="font-semibold text-white">
-                      Bobbi Tea Milk Tea House
+                      Bobbitea Milk Tea House
                     </p>
                   </div>
                 </a>

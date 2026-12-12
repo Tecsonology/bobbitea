@@ -32,7 +32,7 @@ function Navigation() {
             />
             <div className="flex flex-col">
               <span className="font-bold text-base sm:text-xl text-white tracking-tight leading-tight">
-                Bobbi Tea
+                Bobbitea
               </span>
               <span className="text-[11px] sm:text-xs text-emerald-200 font-medium tracking-wider uppercase">
                 MilkTea House
