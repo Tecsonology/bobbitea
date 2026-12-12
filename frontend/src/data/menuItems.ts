@@ -2,8 +2,7 @@
 import type { MenuItem } from "../types/menu";
 
 import coffeeImg from "../assets/categories/coffee.png";
-import pizzaImg from "../assets/categories/pizza.png";
-import silogImg from "../assets/categories/sillog.png";
+
 import snackImg from "../assets/categories/snacks.png";
 
 export const menuItems: Record<string, MenuItem[]> = {

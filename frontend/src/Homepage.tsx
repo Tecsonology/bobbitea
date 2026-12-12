@@ -1,4 +1,3 @@
-import React from 'react'
 import AboutUs from "./sections/AboutUs"
 import BestSeller from "./sections/BestSeller"
 import CallToAction from "./sections/CallToAction"
