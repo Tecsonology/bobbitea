@@ -10,19 +10,19 @@ function Hero() {
       <img
         src={herobg}
         alt="Bobbi Tea Milk Tea House spread"
-        className="absolute inset-0 w-full h-full object-cover scale-105"
+        className="absolute inset-0 z-0 w-full h-full object-cover scale-105"
       />
 
       {/* Rich Atmospheric Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-emerald-950/60 to-emerald-950/90" />
+      <div className="absolute inset-0 z-0 bg-gradient-to-b from-black/75 via-emerald-950/60 to-emerald-950/90" />
 
       {/* Main Content */}
-      <div className="relative z-10 max-w-4xl mx-auto px-6 pt-16 pb-12 flex flex-col items-center">
+      <div className="relative z-10 max-w-4xl mx-auto px-6 pt-28 pb-14 flex flex-col items-center">
         {/* Top Brand Badge */}
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-900/70 backdrop-blur-md border border-emerald-400/30 text-emerald-200 text-xs sm:text-sm font-semibold tracking-wide mb-6 shadow-sm">
-          <span>🍃</span>
+        <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-emerald-300 text-xs sm:text-sm font-semibold tracking-wide uppercase mb-6">
+          <span>🧋</span>
           <span>Bobbi Tea Milk Tea House</span>
-        </div>
+        </span>
 
         {/* Headline */}
         <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.12] drop-shadow-sm">

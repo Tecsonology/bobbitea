@@ -1,4 +1,3 @@
-
 const features = [
   {
     title: "Fresh Ingredients",
@@ -34,32 +33,39 @@ const features = [
 
 function WhyChooseUs() {
   return (
-    <div className="w-full flex justify-center items-center py-20">
-      <div className="w-[70%]">
-        <h1 className="text-5xl font-bold text-green-600 text-center">
-          Why Choose Us?
-        </h1>
+    <section className="w-full py-20 px-6 bg-gray-50/50">
+      <div className="max-w-6xl mx-auto">
+        <div className="text-center max-w-2xl mx-auto">
+          <span className="text-sm font-semibold uppercase tracking-wider text-green-600">
+            Our Promise
+          </span>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-2">
+            Why <span className="text-green-600">Choose Us?</span>
+          </h2>
+        </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-10">
-          {features.map((item, index) => (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+          {features.map((item) => (
             <div
-              key={index}
-              className="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition"
+              key={item.title}
+              className="group bg-white rounded-2xl border border-gray-100 shadow-sm p-6 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
             >
-              <div className="text-4xl">{item.icon}</div>
+              <div className="w-14 h-14 rounded-xl bg-green-50 flex items-center justify-center text-3xl group-hover:scale-110 transition-transform duration-300">
+                {item.icon}
+              </div>
 
-              <h2 className="text-xl font-bold mt-3">
+              <h3 className="text-xl font-bold text-gray-900 mt-5">
                 {item.title}
-              </h2>
+              </h3>
 
-              <p className="text-gray-500 text-sm mt-2">
+              <p className="text-gray-500 text-sm leading-relaxed mt-2">
                 {item.description}
               </p>
             </div>
           ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 }
 

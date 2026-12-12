@@ -134,7 +134,7 @@ function ContactUs() {
                       Email
                     </p>
                     <p className="font-semibold text-stone-900 group-hover:text-emerald-700 transition-colors mt-0.5 break-all">
-                      bobbitea@example.com
+                      bobbiteamilkteahouse@gmail.com
                     </p>
                     <p className="text-xs text-stone-500">Send us a message</p>
                   </div>
@@ -159,7 +159,7 @@ function ContactUs() {
               </div>
 
               <a
-                href="https://facebook.com"
+                href="https://www.facebook.com/Bobbiteamilkteahouse"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold px-5 py-2.5 rounded-full transition-colors shadow-sm"

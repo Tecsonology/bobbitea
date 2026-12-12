@@ -77,7 +77,7 @@ function BestSeller() {
   const navigate = useNavigate();
 
   const bestSellers: MenuItem[] = [
-    ...menuItems.coffee_bob.slice(0, 1),
+  
     ...menuItems.coffee_bob.slice(0, 1),
     ...menuItems.pizza.slice(0, 1),
     ...menuItems.silog_meals.slice(0, 1),

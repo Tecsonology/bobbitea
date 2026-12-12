@@ -4,7 +4,6 @@ import Pizza from '../assets/categories/pizza.png';
 import Coffee from '../assets/categories/coffee.png';
 import FruitSoda from '../assets/categories/fruitsoda.png';
 import Silog from '../assets/categories/sillog.png';
-import Snacks from '../assets/categories/snacks.png';
 
 import { menuItems } from '../data/menuItems';
 import type { MenuItem, Category } from '../types/menu';
@@ -30,27 +29,8 @@ const categories: Category[] = [
     image: FruitSoda,
     menuCode: menuItems.fruitSoda,
   },
-  {
-    title: 'Snacks',
-    image: Snacks,
-    menuCode: menuItems.snacks,
-  },
-  // Note: Remove or replace these duplicates with real categories when ready
-  {
-    title: 'Snacks 2',
-    image: Snacks,
-    menuCode: menuItems.snacks,
-  },
-  {
-    title: 'Snacks 3',
-    image: Snacks,
-    menuCode: menuItems.snacks,
-  },
-  {
-    title: 'Snacks 4',
-    image: Snacks,
-    menuCode: menuItems.snacks,
-  },
+
+  
 ];
 
 function FeaturedCategories() {
@@ -119,12 +99,14 @@ function FeaturedCategories() {
 
         {/* Primary Call to Action */}
         <div className="mt-14 flex justify-center">
-          <button className="group inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 active:scale-[0.98] text-white px-8 py-4 rounded-full text-lg font-bold shadow-lg shadow-emerald-600/25 transition-all duration-200 cursor-pointer">
+          <a href="/delivery">
+            <button className="group inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 active:scale-[0.98] text-white px-8 py-4 rounded-full text-lg font-bold shadow-lg shadow-emerald-600/25 transition-all duration-200 cursor-pointer">
             <span>ORDER NOW</span>
             <span className="transition-transform duration-200 group-hover:translate-x-1">
               →
             </span>
           </button>
+          </a>
         </div>
       </div>
     </section>

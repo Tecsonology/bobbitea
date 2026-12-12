@@ -6,9 +6,10 @@ function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
 
   const navLinks = [
+    {name: "Home", path: "/"},
     { name: 'Menu', path: '/menu' },
     { name: 'Contact Us', path: '/contacts' },
-    { name: 'FAQ', path: '/faq' },
+    //{ name: 'FAQ', path: '/faq' },
   ];
 
   const closeMenu = () => setIsOpen(false);

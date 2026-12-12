@@ -2,10 +2,10 @@ function Footer() {
   const currentYear = new Date().getFullYear();
 
   const quickLinks = [
-    { label: 'Home', href: '#home' },
-    { label: 'Menu', href: '#menu' },
-    { label: 'About Us', href: '#about' },
-    { label: 'Contact Us', href: '#contact' },
+    { label: 'Home', href: '/' },
+    { label: 'Menu', href: '/menu' },
+    { label: 'About Us', href: '/about-us' },
+    { label: 'Contact Us', href: '/contacts' },
   ];
 
   return (
@@ -79,7 +79,7 @@ function Footer() {
 
               <li>
                 <a
-                  href="https://www.facebook.com"
+                  href="https://www.facebook.com/Bobbiteamilkteahouse"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group flex items-center gap-3 text-stone-300 hover:text-white transition-colors"

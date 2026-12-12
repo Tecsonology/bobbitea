@@ -7,6 +7,7 @@ import OrderNow from './OrderNow.tsx'
 import Homepage from './Homepage.tsx'
 import Menu from './Menu.tsx'
 import ContactUs from './ContactUs.tsx'
+import AboutPage from './AboutPage.tsx'
 
 
 const router = createBrowserRouter([
@@ -32,6 +33,11 @@ const router = createBrowserRouter([
       {
         path: '/contacts',
         element: <ContactUs />
+      },
+
+      {
+        path: '/about-us',
+        element: <AboutPage />
       }
     ]
 
